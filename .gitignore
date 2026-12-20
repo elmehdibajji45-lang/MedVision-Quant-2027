@@ -1,0 +1,45 @@
+# Python & virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Next.js & Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+*.tsbuildinfo
+npm-debug.log*
+
+# Medical Datasets & Heavy Weights (EXCLUDED per submission rules — see README.md for sources)
+data/
+*.dcm
+*.nii
+*.nii.gz
+*.nrrd
+*.npz
+*.pth
+*.pt
+*.onnx
+*.bin
+*.sqlite
+*.db
+*.stl
+*.obj
+
+# Logs & OS & Temp
+debug.log
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Submission archive folder & large duplicate binaries
+remise_classroom/
+academic/*.pdf
+academic/*.pptx
+academic/*.docx

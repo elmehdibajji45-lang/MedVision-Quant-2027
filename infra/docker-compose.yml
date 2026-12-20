@@ -1,0 +1,16 @@
+# Optional Orthanc PACS sidecar (NOT required — MedVision-Quant 2027 runs 100% natively
+# via backend/core/local_pacs.py using SQLite + local filesystem DICOMweb storage).
+services:
+  orthanc:
+    image: orthancteam/orthanc:latest
+    container_name: medvision_orthanc_optional
+    ports:
+      - "8042:8042"
+      - "4242:4242"
+    environment:
+      ORTHANC__NAME: "MedVision-Quant-Local-Orthanc"
+      ORTHANC__DICOM_WEB__ENABLE: "true"
+      ORTHANC__AUTHENTICATION_ENABLED: "false"
+    volumes:
+      - ../data/orthanc_db:/var/lib/orthanc/db
+    restart: unless-stopped

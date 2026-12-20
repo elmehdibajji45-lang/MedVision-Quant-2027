@@ -1,0 +1,517 @@
+{
+  "telemetry": {
+    "device_name": "NVIDIA GeForce GTX 1650 Ti",
+    "cuda_available": true,
+    "architecture": "Turing (No Tensor Cores — FP32 / CPU-INT8)",
+    "vram_total_mb": 4096.0,
+    "vram_cap_mb": 3300.0,
+    "vram_driver_used_mb": 1743.7,
+    "vram_pytorch_allocated_mb": 0.0,
+    "vram_pytorch_reserved_mb": 0.0,
+    "vram_pytorch_peak_mb": 0.0,
+    "vram_guardrail_ok": true,
+    "vram_utilization_pct": 42.6,
+    "gpu_utilization_pct": 47.0,
+    "gpu_temp_c": 72.0,
+    "ram_used_gb": 15.68,
+    "ram_available_gb": 16.07,
+    "ram_total_gb": 31.75,
+    "ram_percent": 49.4,
+    "cpu_percent": 39.8,
+    "active_cuda_model": null,
+    "cuda_resident_count": 0,
+    "offloaded_models": [],
+    "offline_mode": true,
+    "security_badge": "100% OFFLINE — ZERO CLOUD",
+    "cloud_connections": 0
+  },
+  "quantization_benchmark": {
+    "benchmark_timestamp_utc": "2026-12-13T23:39:25.316494+00:00",
+    "hardware": {
+      "gpu": "NVIDIA GeForce GTX 1650 Ti",
+      "cuda_available": true,
+      "vram_guardrail_mb": 3300.0,
+      "volume_shape": [
+        128,
+        160,
+        160
+      ],
+      "sw_roi_size": [
+        96,
+        96,
+        96
+      ],
+      "trials_per_mode": 3
+    },
+    "modes": [
+      {
+        "id": "full_fp32",
+        "name": "Full FP32 (CUDA Whole-Volume)",
+        "latency_ms": 210.32,
+        "peak_vram_mb": 167.57,
+        "model_size_mb": 4.58,
+        "dice": 0.8104,
+        "nsd_2mm": 0.7983,
+        "device": "cuda:0"
+      },
+      {
+        "id": "pure_int8",
+        "name": "Pure INT8 (CPU ONNX Scout)",
+        "latency_ms": 136.59,
+        "peak_vram_mb": 0.0,
+        "model_size_mb": 0.0381,
+        "dice": 0.845,
+        "nsd_2mm": 0.9122,
+        "device": "CPU (ONNX INT8)"
+      },
+      {
+        "id": "adaptive_dual_pass",
+        "name": "Adaptive Dual-Pass (INT8 -> FP32)",
+        "latency_ms": 157.43,
+        "pass1_int8_ms": 102.47,
+        "pass2_fp32_ms": 54.11,
+        "peak_vram_mb": 112.45,
+        "model_size_mb": 0.0381,
+        "hybrid_weights_mb": 4.618,
+        "dice": 0.8319,
+        "nsd_2mm": 0.8318,
+        "roi_bounds": [
+          18,
+          21,
+          52,
+          114,
+          117,
+          148
+        ],
+        "device": "CPU INT8 -> cuda:0 FP32"
+      }
+    ],
+    "kpis": {
+      "speedup_vs_fp32": 1.34,
+      "vram_saved_pct": 32.89,
+      "pure_int8_vram_saved_pct": 100.0,
+      "footprint_reduction_mb": 4.542,
+      "dice_retention_pct": 102.65,
+      "nsd_retention_pct": 104.2
+    }
+  },
+  "multimodal": {
+    "mri_t0": {
+      "latency_ms": 1739.52,
+      "peak_vram_mb": 48.45,
+      "radiomics": {
+        "empty": false,
+        "voxel_count": 9534,
+        "volume_cm3": 9.534,
+        "volume_mm3": 9534.0,
+        "recist_max_diameter_mm": 36.35,
+        "recist_slice_z": 64,
+        "recist_endpoints_yx": [
+          [
+            87,
+            97
+          ],
+          [
+            51,
+            92
+          ]
+        ],
+        "surface_area_cm2": 28.773,
+        "sphericity": 0.7557,
+        "centroid_zyx": [
+          64.75,
+          67.56,
+          100.08
+        ],
+        "bbox_zyx": [
+          53,
+          51,
+          89,
+          77,
+          87,
+          111
+        ],
+        "intensity": {
+          "mean": 786.331,
+          "std": 156.977,
+          "min": 175.479,
+          "max": 932.125,
+          "p10": 638.944,
+          "p50": 870.519,
+          "p90": 899.409,
+          "iqr": 206.209,
+          "skewness": -1.8033,
+          "kurtosis": 2.9543,
+          "entropy": 3.3686
+        },
+        "texture": {
+          "glcm_contrast": 20.0773,
+          "glcm_dissimilarity": 2.1999,
+          "glcm_homogeneity": 0.5538,
+          "glcm_energy": 0.2575,
+          "glcm_correlation": 0.8247,
+          "glcm_asm": 0.0664
+        }
+      },
+      "mesh_vertices": 3936,
+      "mesh_faces": 7868
+    },
+    "ct_cranial": {
+      "latency_ms": 1473.06,
+      "peak_vram_mb": 117.01,
+      "radiomics": {
+        "empty": false,
+        "voxel_count": 170623,
+        "volume_cm3": 170.623,
+        "volume_mm3": 170623.0,
+        "recist_max_diameter_mm": 113.0,
+        "recist_slice_z": 63,
+        "recist_endpoints_yx": [
+          [
+            24,
+            88
+          ],
+          [
+            136,
+            73
+          ]
+        ],
+        "surface_area_cm2": 641.875,
+        "sphericity": 0.2318,
+        "centroid_zyx": [
+          61.68,
+          81.47,
+          80.44
+        ],
+        "bbox_zyx": [
+          1,
+          24,
+          32,
+          111,
+          136,
+          131
+        ],
+        "intensity": {
+          "mean": 672.947,
+          "std": 301.816,
+          "min": 37.06,
+          "max": 1567.689,
+          "p10": 224.188,
+          "p50": 766.05,
+          "p90": 984.107,
+          "iqr": 523.551,
+          "skewness": -0.3227,
+          "kurtosis": -0.7073,
+          "entropy": 4.0797
+        },
+        "texture": {
+          "glcm_contrast": 19.7853,
+          "glcm_dissimilarity": 3.1053,
+          "glcm_homogeneity": 0.3531,
+          "glcm_energy": 0.1219,
+          "glcm_correlation": 0.639,
+          "glcm_asm": 0.0149
+        }
+      },
+      "mesh_vertices": 9731,
+      "mesh_faces": 19466
+    },
+    "cxr_thorax": {
+      "latency_ms": 1353.9,
+      "peak_vram_mb": 176.77,
+      "primary_finding": "Consolidation / Infiltrate",
+      "primary_probability": 0.7424,
+      "ctr_ratio": 0.35,
+      "ctr_status": "Normal",
+      "radiomics": {
+        "empty": false,
+        "voxel_count": 11583,
+        "volume_cm3": 5.676,
+        "volume_mm3": 5675.67,
+        "recist_max_diameter_mm": 247.29,
+        "recist_slice_z": 0,
+        "recist_endpoints_yx": [
+          [
+            94,
+            153
+          ],
+          [
+            381,
+            359
+          ]
+        ],
+        "surface_area_cm2": 3.932,
+        "sphericity": 0.4612,
+        "centroid_zyx": [
+          0.0,
+          276.85,
+          275.81
+        ],
+        "bbox_zyx": [
+          0,
+          88,
+          149,
+          0,
+          388,
+          363
+        ],
+        "intensity": {
+          "mean": 3050.536,
+          "std": 253.096,
+          "min": 1988.0,
+          "max": 3871.0,
+          "p10": 2710.2,
+          "p50": 3029.0,
+          "p90": 3371.0,
+          "iqr": 325.0,
+          "skewness": -0.0299,
+          "kurtosis": 0.0093,
+          "entropy": 4.0793
+        },
+        "texture": {
+          "glcm_contrast": 3.4828,
+          "glcm_dissimilarity": 1.3687,
+          "glcm_homogeneity": 0.4905,
+          "glcm_energy": 0.1241,
+          "glcm_correlation": 0.8865,
+          "glcm_asm": 0.0154
+        }
+      }
+    }
+  },
+  "digital_twin_pde": {
+    "natural_history": {
+      "runtime_seconds": 3.107,
+      "baseline_volume_cm3": 10.432,
+      "untreated_12m_volume_cm3": 137.288,
+      "projected_12m_volume_cm3": 134.437,
+      "volume_reduction_vs_untreated_pct": 2.08,
+      "time_to_progression_days": 40.0,
+      "recurrence_risk_pct": 100.0,
+      "milestones": [
+        {
+          "month": 0,
+          "untreated_volume_cm3": 10.432,
+          "simulated_volume_cm3": 10.746,
+          "microscopic_infiltration_halo_cm3": 14.007,
+          "total_at_risk_cm3": 24.753
+        },
+        {
+          "month": 3,
+          "untreated_volume_cm3": 21.52,
+          "simulated_volume_cm3": 21.242,
+          "microscopic_infiltration_halo_cm3": 38.178,
+          "total_at_risk_cm3": 59.42
+        },
+        {
+          "month": 6,
+          "untreated_volume_cm3": 43.88,
+          "simulated_volume_cm3": 43.485,
+          "microscopic_infiltration_halo_cm3": 62.063,
+          "total_at_risk_cm3": 105.548
+        },
+        {
+          "month": 9,
+          "untreated_volume_cm3": 86.112,
+          "simulated_volume_cm3": 84.022,
+          "microscopic_infiltration_halo_cm3": 74.286,
+          "total_at_risk_cm3": 158.308
+        },
+        {
+          "month": 12,
+          "untreated_volume_cm3": 137.288,
+          "simulated_volume_cm3": 134.437,
+          "microscopic_infiltration_halo_cm3": 82.963,
+          "total_at_risk_cm3": 217.4
+        }
+      ]
+    },
+    "resection": {
+      "runtime_seconds": 3.699,
+      "baseline_volume_cm3": 10.432,
+      "untreated_12m_volume_cm3": 137.288,
+      "projected_12m_volume_cm3": 113.428,
+      "volume_reduction_vs_untreated_pct": 17.38,
+      "time_to_progression_days": 260.0,
+      "recurrence_risk_pct": 100.0,
+      "milestones": [
+        {
+          "month": 0,
+          "untreated_volume_cm3": 10.432,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 0.017,
+          "total_at_risk_cm3": 0.017
+        },
+        {
+          "month": 3,
+          "untreated_volume_cm3": 21.52,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 7.513,
+          "total_at_risk_cm3": 7.513
+        },
+        {
+          "month": 6,
+          "untreated_volume_cm3": 43.88,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 87.528,
+          "total_at_risk_cm3": 87.528
+        },
+        {
+          "month": 9,
+          "untreated_volume_cm3": 86.112,
+          "simulated_volume_cm3": 25.89,
+          "microscopic_infiltration_halo_cm3": 120.623,
+          "total_at_risk_cm3": 146.513
+        },
+        {
+          "month": 12,
+          "untreated_volume_cm3": 137.288,
+          "simulated_volume_cm3": 113.428,
+          "microscopic_infiltration_halo_cm3": 93.762,
+          "total_at_risk_cm3": 207.19
+        }
+      ]
+    },
+    "radiotherapy": {
+      "runtime_seconds": 4.066,
+      "baseline_volume_cm3": 10.432,
+      "untreated_12m_volume_cm3": 137.288,
+      "projected_12m_volume_cm3": 17.2,
+      "volume_reduction_vs_untreated_pct": 87.47,
+      "time_to_progression_days": 360.0,
+      "recurrence_risk_pct": 97.8,
+      "milestones": [
+        {
+          "month": 0,
+          "untreated_volume_cm3": 10.432,
+          "simulated_volume_cm3": 10.746,
+          "microscopic_infiltration_halo_cm3": 14.007,
+          "total_at_risk_cm3": 24.753
+        },
+        {
+          "month": 3,
+          "untreated_volume_cm3": 21.52,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 0.0,
+          "total_at_risk_cm3": 0.0
+        },
+        {
+          "month": 6,
+          "untreated_volume_cm3": 43.88,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 11.351,
+          "total_at_risk_cm3": 11.351
+        },
+        {
+          "month": 9,
+          "untreated_volume_cm3": 86.112,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 38.617,
+          "total_at_risk_cm3": 38.617
+        },
+        {
+          "month": 12,
+          "untreated_volume_cm3": 137.288,
+          "simulated_volume_cm3": 17.2,
+          "microscopic_infiltration_halo_cm3": 70.13,
+          "total_at_risk_cm3": 87.33
+        }
+      ]
+    },
+    "combined": {
+      "runtime_seconds": 3.937,
+      "baseline_volume_cm3": 10.432,
+      "untreated_12m_volume_cm3": 137.288,
+      "projected_12m_volume_cm3": 0.0,
+      "volume_reduction_vs_untreated_pct": 100.0,
+      "time_to_progression_days": null,
+      "recurrence_risk_pct": 50.1,
+      "milestones": [
+        {
+          "month": 0,
+          "untreated_volume_cm3": 10.432,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 0.017,
+          "total_at_risk_cm3": 0.017
+        },
+        {
+          "month": 3,
+          "untreated_volume_cm3": 21.52,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 0.0,
+          "total_at_risk_cm3": 0.0
+        },
+        {
+          "month": 6,
+          "untreated_volume_cm3": 43.88,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 0.0,
+          "total_at_risk_cm3": 0.0
+        },
+        {
+          "month": 9,
+          "untreated_volume_cm3": 86.112,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 0.0,
+          "total_at_risk_cm3": 0.0
+        },
+        {
+          "month": 12,
+          "untreated_volume_cm3": 137.288,
+          "simulated_volume_cm3": 0.0,
+          "microscopic_infiltration_halo_cm3": 0.052,
+          "total_at_risk_cm3": 0.052
+        }
+      ]
+    }
+  },
+  "counterfactual_xai": {
+    "mri_3d": {
+      "original_probability": 0.9996,
+      "healthy_twin_probability": 0.0062,
+      "causal_drop_delta_p": 0.9934,
+      "conformal_coverage_guarantee": 0.95,
+      "conformal_q_hat": 0.9697,
+      "zone_volumes_cm3": {
+        "high_confidence_core_95": 1.24,
+        "uncertain_infiltration_margin": 9.53,
+        "conformal_outer_safety_bound": 14.157
+      }
+    },
+    "cxr_2d": {
+      "primary_finding": "Consolidation / Infiltrate",
+      "original_probability": 0.7424,
+      "healthy_twin_probability": 0.0289,
+      "causal_drop_delta_p": 0.7135,
+      "zone_areas_px": {
+        "high_confidence_core_95": 16757,
+        "uncertain_infiltration_margin": 14188,
+        "conformal_outer_safety_bound": 3692
+      }
+    }
+  },
+  "longitudinal_4d": {
+    "days_between": 90.0,
+    "baseline_volume_cm3": 9.534,
+    "followup_volume_cm3": 10.611,
+    "delta_volume_cm3": 1.077,
+    "delta_volume_pct": 11.3,
+    "baseline_recist_mm": 36.35,
+    "followup_recist_mm": 38.95,
+    "delta_recist_mm": 2.6,
+    "delta_recist_pct": 7.15,
+    "volumetric_doubling_time_days": 582.9,
+    "recist_class": "SD",
+    "recist_label": "Stable Disease",
+    "growth_voxels": 1690,
+    "regression_voxels": 613,
+    "stable_overlap_voxels": 8921,
+    "registration_ncc_before": 0.9442,
+    "registration_ncc_after": 0.9886
+  },
+  "copilot_voice": {
+    "voice_commands_tested": 8,
+    "voice_commands_recognized": 8,
+    "verifier_sample_corrections": 0
+  }
+}

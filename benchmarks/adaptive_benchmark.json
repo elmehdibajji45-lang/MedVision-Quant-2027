@@ -1,0 +1,70 @@
+{
+  "benchmark_timestamp_utc": "2026-12-15T20:24:18.721078+00:00",
+  "hardware": {
+    "gpu": "NVIDIA GeForce GTX 1650 Ti",
+    "cuda_available": true,
+    "vram_guardrail_mb": 3300.0,
+    "volume_shape": [
+      128,
+      160,
+      160
+    ],
+    "sw_roi_size": [
+      96,
+      96,
+      96
+    ],
+    "trials_per_mode": 3
+  },
+  "modes": [
+    {
+      "id": "full_fp32",
+      "name": "Full FP32 (CUDA Whole-Volume)",
+      "latency_ms": 218.36,
+      "peak_vram_mb": 103.57,
+      "model_size_mb": 4.58,
+      "dice": 0.8104,
+      "nsd_2mm": 0.7983,
+      "device": "cuda:0"
+    },
+    {
+      "id": "pure_int8",
+      "name": "Pure INT8 (CPU ONNX Scout)",
+      "latency_ms": 137.33,
+      "peak_vram_mb": 0.0,
+      "model_size_mb": 0.0381,
+      "dice": 0.845,
+      "nsd_2mm": 0.9122,
+      "device": "CPU (ONNX INT8)"
+    },
+    {
+      "id": "adaptive_dual_pass",
+      "name": "Adaptive Dual-Pass (INT8 -> FP32)",
+      "latency_ms": 192.06,
+      "pass1_int8_ms": 98.76,
+      "pass2_fp32_ms": 92.74,
+      "peak_vram_mb": 48.45,
+      "model_size_mb": 0.0381,
+      "hybrid_weights_mb": 4.618,
+      "dice": 0.8319,
+      "nsd_2mm": 0.8318,
+      "roi_bounds": [
+        18,
+        21,
+        52,
+        114,
+        117,
+        148
+      ],
+      "device": "CPU INT8 -> cuda:0 FP32"
+    }
+  ],
+  "kpis": {
+    "speedup_vs_fp32": 1.14,
+    "vram_saved_pct": 53.22,
+    "pure_int8_vram_saved_pct": 100.0,
+    "footprint_reduction_mb": 4.542,
+    "dice_retention_pct": 102.65,
+    "nsd_retention_pct": 104.2
+  }
+}
