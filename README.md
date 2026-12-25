@@ -1,5 +1,17 @@
 # MedVision-Quant 2027 (Genesis Local Edition)
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-CUDA_FP32-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/ONNX_Runtime-INT8-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime" />
+  <img src="https://img.shields.io/badge/FastAPI-DICOMweb_PACS-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js_15-Three.js_3D-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
+  <img src="https://img.shields.io/badge/VRAM-%3C3.3_GB_(GTX_1650_Ti)-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="GTX 1650 Ti" />
+  <img src="https://img.shields.io/badge/Deployment-100%25_Offline-10b981?style=flat-square" alt="100% Offline" />
+</p>
+
+> **English Summary:** 100% offline multi-modal medical imaging workstation featuring an Adaptive Dual-Pass CPU INT8 → GPU FP32 segmentation engine (**1.34× speedup, −32.89% peak VRAM**), a 4D anisotropic Fisher-Kolmogorov tumor digital twin, counterfactual healthy-twin XAI, and a deterministic-verified local clinical copilot—engineered to run under **3.3 GB VRAM** on a consumer GTX 1650 Ti.
+
 **Station Clinique 100 % Hors-Ligne d'Imagerie Médicale Multi-Modale, Jumeau Numérique Oncologique 4D, IA Explicable Contrefactuelle & Quantification Edge GPU**  
 Conçue pour un poste **Windows 11** autonome équipé d'une **NVIDIA GTX 1650 / 1650 Ti (4 Go VRAM Turing, sans Tensor Cores)** et **32 Go RAM**, avec **zéro dépendance cloud** et **zéro Docker obligatoire**.
 
